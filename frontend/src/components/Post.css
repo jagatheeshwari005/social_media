@@ -1,0 +1,164 @@
+.post {
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #efefef;
+}
+
+.post-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-username {
+  font-weight: 600;
+  color: #262626;
+}
+
+.delete-post-btn {
+  background: none;
+  color: #ed4956;
+  font-size: 14px;
+  padding: 4px 8px;
+}
+
+.post-image-container {
+  width: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+}
+
+.post-image {
+  width: 100%;
+  max-height: 600px;
+  object-fit: contain;
+}
+
+.post-actions {
+  padding: 12px 16px;
+  border-bottom: 1px solid #efefef;
+}
+
+.post-actions-left {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.like-btn,
+.comment-btn,
+.share-btn {
+  background: none;
+  color: #262626;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  transition: opacity 0.2s;
+}
+
+.like-btn:hover,
+.comment-btn:hover,
+.share-btn:hover {
+  opacity: 0.7;
+}
+
+.like-btn.liked {
+  color: #ed4956;
+}
+
+.share-menu-container {
+  position: relative;
+}
+
+.share-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  min-width: 300px;
+  margin-top: 8px;
+}
+
+.share-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #efefef;
+}
+
+.share-menu-header h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.close-share-menu {
+  background: none;
+  font-size: 24px;
+  color: #8e8e8e;
+  line-height: 1;
+}
+
+.share-menu-content {
+  padding: 16px;
+}
+
+.share-note {
+  font-size: 12px;
+  color: #8e8e8e;
+  margin-top: 8px;
+}
+
+.post-content {
+  padding: 12px 16px;
+}
+
+.post-likes {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #262626;
+}
+
+.post-caption {
+  margin-bottom: 8px;
+  color: #262626;
+}
+
+.caption-username {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.view-comments-btn {
+  background: none;
+  color: #8e8e8e;
+  font-size: 14px;
+  padding: 0;
+  margin-top: 4px;
+}
+
+.view-comments-btn:hover {
+  color: #262626;
+}
+
