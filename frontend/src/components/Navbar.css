@@ -1,6 +1,6 @@
 .navbar {
-  background-color: #fff;
-  border-bottom: 1px solid #dbdbdb;
+  background-color: var(--color-navbar);
+  border-bottom: 1px solid var(--color-border);
   position: sticky;
   top: 0;
   z-index: 100;
@@ -18,7 +18,7 @@
 .navbar-logo {
   font-size: 24px;
   font-weight: bold;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .navbar-search {
@@ -31,10 +31,11 @@
 .navbar-search input {
   width: 100%;
   padding: 8px 16px;
-  background-color: #efefef;
+  background-color: var(--color-bg-muted);
   border: none;
   border-radius: 8px;
   font-size: 14px;
+  color: var(--color-text-primary);
 }
 
 .search-results {
@@ -42,8 +43,8 @@
   top: 100%;
   left: 0;
   right: 0;
-  background: white;
-  border: 1px solid #dbdbdb;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   margin-top: 4px;
   max-height: 300px;
@@ -54,13 +55,20 @@
 .search-result-item {
   display: flex;
   align-items: center;
-  padding: 12px;
+  padding: 10px 12px;
   gap: 12px;
-  border-bottom: 1px solid #efefef;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.search-result-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
 }
 
 .search-result-item:hover {
-  background-color: #fafafa;
+  background-color: var(--color-bg-muted);
 }
 
 .search-avatar {
@@ -72,12 +80,34 @@
 
 .search-username {
   font-weight: 600;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .search-name {
   font-size: 12px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
+}
+
+.search-follow-btn {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--color-accent);
+  background-color: var(--color-accent);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.search-follow-btn.following {
+  background-color: transparent;
+  color: var(--color-text-primary);
+  border-color: var(--color-border);
+}
+
+.search-follow-btn:hover {
+  opacity: 0.9;
 }
 
 .navbar-links {
@@ -87,7 +117,7 @@
 }
 
 .navbar-link {
-  color: #262626;
+  color: var(--color-text-primary);
   display: flex;
   align-items: center;
   transition: opacity 0.2s;
@@ -107,7 +137,22 @@
 .logout-btn {
   background: none;
   font-size: 14px;
-  color: #262626;
+  color: var(--color-text-primary);
   padding: 4px 8px;
+}
+
+.theme-toggle-btn {
+  background: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+}
+
+.theme-toggle-btn:hover {
+  border-color: var(--color-border);
 }
 

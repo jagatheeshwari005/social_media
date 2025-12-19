@@ -162,13 +162,35 @@ const Post = ({ post, currentUser, onPostDeleted }) => {
 };
 
 const ShareMenu = ({ postId, onShare, onClose }) => {
-  const [users, setUsers] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [searchQuery, setSearchQuery] = useState('');
+  const [results, setResults] = useState([]);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
 
-  React.useEffect(() => {
-    // Fetch users to share with (simplified - in production, fetch from API)
-    setLoading(false);
-  }, []);
+  const handleSearch = async (value) => {
+    setSearchQuery(value);
+    setError('');
+
+    if (!value.trim()) {
+      setResults([]);
+      return;
+    }
+
+    setLoading(true);
+    try {
+      const res = await axios.get(`${API_URL}/users/search?q=${value}`);
+      setResults(res.data);
+    } catch (err) {
+      console.error('Error searching users to share with:', err);
+      setError('Failed to search users. Please try again.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleSelectUser = async (userId) => {
+    await onShare(userId);
+  };
 
   return (
     <div className="share-menu">
@@ -177,11 +199,44 @@ const ShareMenu = ({ postId, onShare, onClose }) => {
         <button onClick={onClose} className="close-share-menu">×</button>
       </div>
       <div className="share-menu-content">
-        <p>Share via Direct Message</p>
-        <p className="share-note">
-          Note: In a full implementation, you would select from your followers
-          or search for users here.
-        </p>
+        <input
+          type="text"
+          placeholder="Search users to share with..."
+          value={searchQuery}
+          onChange={(e) => handleSearch(e.target.value)}
+          className="share-search-input"
+        />
+        {loading && <p className="share-note">Searching...</p>}
+        {error && <p className="share-note" style={{ color: '#ed4956' }}>{error}</p>}
+        {!loading && results.length === 0 && searchQuery.trim() && !error && (
+          <p className="share-note">No users found.</p>
+        )}
+        {!loading && results.length > 0 && (
+          <div className="share-users-list">
+            {results.map((user) => (
+              <button
+                key={user._id}
+                className="share-user-item"
+                onClick={() => handleSelectUser(user._id)}
+              >
+                <img
+                  src={user.profilePic || '/default-avatar.png'}
+                  alt={user.username}
+                  className="share-user-avatar"
+                />
+                <div className="share-user-info">
+                  <span className="share-user-username">{user.username}</span>
+                  <span className="share-user-email">{user.email}</span>
+                </div>
+              </button>
+            ))}
+          </div>
+        )}
+        {!searchQuery && !loading && (
+          <p className="share-note">
+            Search for a user to share this post via Direct Message.
+          </p>
+        )}
       </div>
     </div>
   );

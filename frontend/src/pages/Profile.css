@@ -8,7 +8,7 @@
   display: flex;
   gap: 40px;
   padding-bottom: 40px;
-  border-bottom: 1px solid #dbdbdb;
+  border-bottom: 1px solid var(--color-border);
   margin-bottom: 40px;
 }
 
@@ -26,7 +26,7 @@
   height: 150px;
   border-radius: 50%;
   object-fit: cover;
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   transition: opacity 0.2s;
 }
 
@@ -35,7 +35,7 @@
   align-items: center;
   gap: 6px;
   padding: 6px 12px;
-  background-color: #0095f6;
+  background-color: var(--color-accent);
   color: white;
   border-radius: 4px;
   font-size: 14px;
@@ -45,7 +45,7 @@
 }
 
 .change-profile-pic-btn:hover {
-  background-color: #1877f2;
+  background-color: var(--color-accent-hover);
 }
 
 .change-profile-pic-btn svg {
@@ -69,46 +69,46 @@
 .profile-username {
   font-size: 28px;
   font-weight: 300;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .edit-profile-btn,
 .follow-btn {
   padding: 6px 16px;
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   border-radius: 4px;
-  background: white;
+  background: var(--color-bg-elevated);
   font-weight: 600;
-  color: #262626;
+  color: var(--color-text-primary);
   transition: all 0.2s;
   cursor: pointer;
 }
 
 .edit-profile-btn:hover,
 .follow-btn:hover {
-  background-color: #fafafa;
+  background-color: var(--color-bg-muted);
 }
 
 .follow-btn {
-  background-color: #0095f6;
+  background-color: var(--color-accent);
   color: white;
-  border-color: #0095f6;
+  border-color: var(--color-accent);
 }
 
 .follow-btn:hover {
-  background-color: #1877f2;
-  border-color: #1877f2;
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
 }
 
 .follow-btn.following {
-  background-color: white;
-  color: #262626;
-  border-color: #dbdbdb;
+  background-color: var(--color-bg-elevated);
+  color: var(--color-text-primary);
+  border-color: var(--color-border);
 }
 
 .follow-btn.following:hover {
-  background-color: #fafafa;
-  border-color: #dbdbdb;
+  background-color: var(--color-bg-muted);
+  border-color: var(--color-border);
 }
 
 .edit-profile-form {
@@ -127,13 +127,13 @@
 .form-group label {
   font-weight: 600;
   font-size: 14px;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .edit-profile-form input,
 .edit-profile-form textarea {
   padding: 8px;
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   border-radius: 4px;
   font-size: 14px;
   font-family: inherit;
@@ -146,14 +146,14 @@
 
 .char-count {
   font-size: 12px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
   text-align: right;
 }
 
 .profile-pic-upload-info {
   padding: 12px;
-  background-color: #fafafa;
-  border: 1px solid #dbdbdb;
+  background-color: var(--color-bg-muted);
+  border: 1px solid var(--color-border);
   border-radius: 4px;
 }
 
@@ -165,13 +165,13 @@
 }
 
 .upload-success span {
-  color: #0095f6;
+  color: var(--color-accent);
   font-size: 14px;
   font-weight: 500;
 }
 
 .remove-pic-btn {
-  background-color: #ed4956;
+  background-color: var(--color-danger);
   color: white;
   padding: 4px 8px;
   border-radius: 4px;
@@ -187,13 +187,13 @@
 
 .upload-hint {
   font-size: 13px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
   margin: 0;
   line-height: 1.5;
 }
 
 .save-profile-btn {
-  background-color: #0095f6;
+  background-color: var(--color-accent);
   color: white;
   padding: 10px 16px;
   border-radius: 4px;
@@ -203,7 +203,7 @@
 }
 
 .save-profile-btn:hover:not(:disabled) {
-  background-color: #1877f2;
+  background-color: var(--color-accent-hover);
 }
 
 .save-profile-btn:disabled {
@@ -212,18 +212,18 @@
 }
 
 .cancel-profile-btn {
-  background-color: #efefef;
-  color: #262626;
+  background-color: var(--color-bg-muted);
+  color: var(--color-text-primary);
   padding: 10px 16px;
   border-radius: 4px;
   font-weight: 600;
   cursor: pointer;
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   transition: background-color 0.2s;
 }
 
 .cancel-profile-btn:hover {
-  background-color: #dbdbdb;
+  background-color: var(--color-bg-muted);
 }
 
 .profile-stats {
@@ -240,16 +240,16 @@
 .stat-value {
   font-weight: 600;
   font-size: 16px;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .stat-label {
   font-size: 14px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
 }
 
 .profile-bio {
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .profile-bio p {
@@ -264,7 +264,7 @@
   text-align: center;
   font-size: 18px;
   font-weight: 600;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
   margin-bottom: 30px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -279,7 +279,7 @@
 .no-posts {
   text-align: center;
   padding: 60px 20px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
 }
 
 @media (max-width: 768px) {

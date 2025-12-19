@@ -1,5 +1,5 @@
 .comment-section {
-  border-top: 1px solid #efefef;
+  border-top: 1px solid var(--color-border-subtle);
   padding: 12px 16px;
 }
 
@@ -28,7 +28,7 @@
 }
 
 .comment-text {
-  color: #262626;
+  color: var(--color-text-primary);
   margin-bottom: 4px;
 }
 
@@ -45,12 +45,12 @@
 
 .comment-time {
   font-size: 12px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
 }
 
 .delete-comment-btn {
   background: none;
-  color: #ed4956;
+  color: var(--color-danger);
   font-size: 12px;
   padding: 0;
 }
@@ -60,19 +60,19 @@
   gap: 8px;
   align-items: center;
   padding-top: 12px;
-  border-top: 1px solid #efefef;
+  border-top: 1px solid var(--color-border-subtle);
 }
 
 .comment-input {
   flex: 1;
   padding: 8px;
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   border-radius: 4px;
   font-size: 14px;
 }
 
 .comment-submit-btn {
-  background-color: #0095f6;
+  background-color: var(--color-accent);
   color: white;
   padding: 8px 16px;
   border-radius: 4px;

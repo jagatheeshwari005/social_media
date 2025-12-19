@@ -1,6 +1,6 @@
 .post {
-  background: white;
-  border: 1px solid #dbdbdb;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   margin-bottom: 20px;
 }
@@ -28,12 +28,12 @@
 
 .post-username {
   font-weight: 600;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .delete-post-btn {
   background: none;
-  color: #ed4956;
+  color: var(--color-danger);
   font-size: 14px;
   padding: 4px 8px;
 }
@@ -53,7 +53,7 @@
 
 .post-actions {
   padding: 12px 16px;
-  border-bottom: 1px solid #efefef;
+  border-bottom: 1px solid var(--color-border-subtle);
 }
 
 .post-actions-left {
@@ -66,7 +66,7 @@
 .comment-btn,
 .share-btn {
   background: none;
-  color: #262626;
+  color: var(--color-text-primary);
   padding: 0;
   display: flex;
   align-items: center;
@@ -80,7 +80,7 @@
 }
 
 .like-btn.liked {
-  color: #ed4956;
+  color: var(--color-danger);
 }
 
 .share-menu-container {
@@ -91,8 +91,8 @@
   position: absolute;
   top: 100%;
   left: 0;
-  background: white;
-  border: 1px solid #dbdbdb;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   z-index: 10;
@@ -116,18 +116,75 @@
 .close-share-menu {
   background: none;
   font-size: 24px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
   line-height: 1;
 }
 
 .share-menu-content {
   padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.share-search-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.share-users-list {
+  max-height: 250px;
+  overflow-y: auto;
+  border-top: 1px solid var(--color-border-subtle);
+  margin-top: 8px;
+}
+
+.share-user-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.share-user-item:hover {
+  background-color: var(--color-bg-muted);
+}
+
+.share-user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.share-user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.share-user-username {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-text-primary);
+}
+
+.share-user-email {
+  font-size: 12px;
+  color: var(--color-text-secondary);
 }
 
 .share-note {
   font-size: 12px;
-  color: #8e8e8e;
-  margin-top: 8px;
+  color: var(--color-text-secondary);
+  margin-top: 4px;
 }
 
 .post-content {
@@ -137,12 +194,12 @@
 .post-likes {
   font-weight: 600;
   margin-bottom: 8px;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .post-caption {
   margin-bottom: 8px;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .caption-username {
@@ -152,13 +209,13 @@
 
 .view-comments-btn {
   background: none;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
   font-size: 14px;
   padding: 0;
   margin-top: 4px;
 }
 
 .view-comments-btn:hover {
-  color: #262626;
+  color: var(--color-text-primary);
 }
 

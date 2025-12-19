@@ -26,15 +26,26 @@ const Profile = () => {
 
   useEffect(() => {
     fetchProfile();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userId]);
 
   const fetchProfile = async () => {
     try {
       const res = await axios.get(`${API_URL}/users/profile/${userId}`);
-      setProfileUser(res.data);
-      setIsFollowing(
-        res.data.followers.some(f => f._id === currentUser._id)
-      );
+      const profileData = res.data;
+      setProfileUser(profileData);
+
+      // Safely determine if current user is following this profile
+      if (currentUser && profileData.followers) {
+        const isCurrentlyFollowing = profileData.followers.some((f) => {
+          const id =
+            typeof f === 'object' ? f._id?.toString() : f?.toString();
+          return id === currentUser._id?.toString();
+        });
+        setIsFollowing(isCurrentlyFollowing);
+      } else {
+        setIsFollowing(false);
+      }
       setEditForm({
         username: res.data.username,
         bio: res.data.bio || '',
@@ -51,6 +62,11 @@ const Profile = () => {
 
   const handleFollow = async () => {
     try {
+      if (!currentUser) {
+        alert('Please log in again to follow users.');
+        return;
+      }
+
       const res = await axios.post(`${API_URL}/users/follow/${userId}`);
       setIsFollowing(res.data.following);
       
@@ -163,7 +179,8 @@ const Profile = () => {
     );
   }
 
-  const isOwnProfile = userId === currentUser._id;
+  const isOwnProfile =
+    currentUser && userId && userId.toString() === currentUser._id?.toString();
 
   return (
     <>

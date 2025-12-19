@@ -31,7 +31,7 @@ const Signup = () => {
   return (
     <div className="auth-container">
       <div className="auth-box">
-        <h1 className="auth-logo">Instagram</h1>
+        <h1 className="auth-logo">LinkUp</h1>
         <form onSubmit={handleSubmit} className="auth-form">
           <input
             type="text"

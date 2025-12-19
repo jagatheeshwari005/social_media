@@ -1,6 +1,6 @@
 .create-post {
-  background: white;
-  border: 1px solid #dbdbdb;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   margin-bottom: 20px;
 }
@@ -12,13 +12,13 @@
 
 .create-post-header {
   padding: 16px;
-  border-bottom: 1px solid #dbdbdb;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .create-post-header h3 {
   font-size: 18px;
   font-weight: 600;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .create-post-body {
@@ -34,9 +34,9 @@
   align-items: center;
   gap: 12px;
   padding: 20px;
-  border: 2px dashed #dbdbdb;
+  border: 2px dashed var(--color-border);
   border-radius: 8px;
-  background-color: #fafafa;
+  background-color: var(--color-bg-muted);
 }
 
 .image-upload-label {
@@ -45,12 +45,12 @@
   align-items: center;
   gap: 8px;
   cursor: pointer;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
   transition: color 0.2s;
 }
 
 .image-upload-label:hover {
-  color: #0095f6;
+  color: var(--color-accent);
 }
 
 .image-preview {
@@ -61,7 +61,7 @@
 }
 
 .remove-image-btn {
-  background-color: #ed4956;
+  background-color: var(--color-danger);
   color: white;
   padding: 6px 12px;
   border-radius: 4px;
@@ -72,7 +72,7 @@
   width: 100%;
   min-height: 100px;
   padding: 12px;
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   border-radius: 4px;
   font-size: 14px;
   font-family: inherit;
@@ -80,7 +80,7 @@
 }
 
 .submit-post-btn {
-  background-color: #0095f6;
+  background-color: var(--color-accent);
   color: white;
   padding: 8px;
   border-radius: 4px;
@@ -89,7 +89,7 @@
 }
 
 .submit-post-btn:hover:not(:disabled) {
-  background-color: #1877f2;
+  background-color: var(--color-accent-hover);
 }
 
 .submit-post-btn:disabled {
@@ -98,7 +98,7 @@
 }
 
 .error-message {
-  color: #ed4956;
+  color: var(--color-danger);
   font-size: 14px;
 }
 

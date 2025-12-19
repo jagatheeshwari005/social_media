@@ -2,7 +2,6 @@ import React, { useState, useEffect, useContext } from 'react';
 import { AuthContext } from '../context/AuthContext';
 import Navbar from '../components/Navbar';
 import Post from '../components/Post';
-import CreatePost from '../components/CreatePost';
 import axios from 'axios';
 import './Home.css';
 
@@ -38,10 +37,6 @@ const Home = () => {
     return () => clearInterval(interval);
   }, []);
 
-  const handlePostCreated = () => {
-    fetchPosts();
-  };
-
   const handlePostDeleted = (postId) => {
     setPosts(posts.filter(post => post._id !== postId));
   };
@@ -62,7 +57,6 @@ const Home = () => {
       <Navbar />
       <div className="home-container">
         <div className="home-content">
-          <CreatePost onPostCreated={handlePostCreated} />
           {refreshing && <div className="refreshing-indicator">Refreshing feed...</div>}
           <div className="posts-container">
             {posts.length === 0 ? (

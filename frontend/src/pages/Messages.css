@@ -3,13 +3,13 @@
   height: calc(100vh - 60px);
   max-width: 1200px;
   margin: 0 auto;
-  border: 1px solid #dbdbdb;
-  background: white;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-elevated);
 }
 
 .messages-sidebar {
   width: 350px;
-  border-right: 1px solid #dbdbdb;
+  border-right: 1px solid var(--color-border);
   display: flex;
   flex-direction: column;
 }
@@ -19,7 +19,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  border-bottom: 1px solid #dbdbdb;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .messages-sidebar-header h2 {
@@ -29,7 +29,7 @@
 }
 
 .new-message-btn {
-  background-color: #0095f6;
+  background-color: var(--color-accent);
   color: white;
   border: none;
   border-radius: 50%;
@@ -45,19 +45,19 @@
 }
 
 .new-message-btn:hover {
-  background-color: #1877f2;
+  background-color: var(--color-accent-hover);
 }
 
 .new-message-search {
   padding: 12px;
-  border-bottom: 1px solid #dbdbdb;
+  border-bottom: 1px solid var(--color-border);
   position: relative;
 }
 
 .message-search-input {
   width: 100%;
   padding: 8px 12px;
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   font-size: 14px;
 }
@@ -67,8 +67,8 @@
   top: 100%;
   left: 0;
   right: 0;
-  background: white;
-  border: 1px solid #dbdbdb;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
   border-top: none;
   max-height: 300px;
   overflow-y: auto;
@@ -81,11 +81,11 @@
   gap: 12px;
   padding: 12px;
   cursor: pointer;
-  border-bottom: 1px solid #efefef;
+  border-bottom: 1px solid var(--color-border-subtle);
 }
 
 .search-result-message-item:hover {
-  background-color: #fafafa;
+  background-color: var(--color-bg-muted);
 }
 
 .search-result-avatar {
@@ -97,13 +97,13 @@
 
 .search-result-username {
   font-weight: 600;
-  color: #262626;
+  color: var(--color-text-primary);
   font-size: 14px;
 }
 
 .search-result-bio {
   font-size: 12px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
 }
 
 .conversations-list {
@@ -117,16 +117,16 @@
   gap: 12px;
   padding: 12px 20px;
   cursor: pointer;
-  border-bottom: 1px solid #efefef;
+  border-bottom: 1px solid var(--color-border-subtle);
   transition: background-color 0.2s;
 }
 
 .conversation-item:hover {
-  background-color: #fafafa;
+  background-color: var(--color-bg-muted);
 }
 
 .conversation-item.active {
-  background-color: #efefef;
+  background-color: var(--color-bg-muted);
 }
 
 .conversation-avatar {
@@ -145,11 +145,11 @@
 
 .conversation-username {
   font-weight: 600;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .unread-badge {
-  background-color: #0095f6;
+  background-color: var(--color-accent);
   color: white;
   border-radius: 50%;
   width: 20px;
@@ -164,7 +164,7 @@
 .no-conversations {
   padding: 40px 20px;
   text-align: center;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
 }
 
 .messages-main {
@@ -178,7 +178,7 @@
   align-items: center;
   gap: 12px;
   padding: 16px 20px;
-  border-bottom: 1px solid #dbdbdb;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .messages-header-avatar {
@@ -226,12 +226,12 @@
 }
 
 .message-item.received .message-content {
-  background-color: #efefef;
-  color: #262626;
+  background-color: var(--color-bg-muted);
+  color: var(--color-text-primary);
 }
 
 .shared-post {
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   overflow: hidden;
   margin-bottom: 8px;
@@ -246,12 +246,12 @@
 .shared-post p {
   padding: 8px;
   font-size: 14px;
-  color: #262626;
+  color: var(--color-text-primary);
 }
 
 .message-time {
   font-size: 11px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
   padding: 0 4px;
 }
 
@@ -259,19 +259,19 @@
   display: flex;
   gap: 8px;
   padding: 16px 20px;
-  border-top: 1px solid #dbdbdb;
+  border-top: 1px solid var(--color-border);
 }
 
 .message-input {
   flex: 1;
   padding: 10px;
-  border: 1px solid #dbdbdb;
+  border: 1px solid var(--color-border);
   border-radius: 22px;
   font-size: 14px;
 }
 
 .send-message-btn {
-  background-color: #0095f6;
+  background-color: var(--color-accent);
   color: white;
   padding: 10px 20px;
   border-radius: 22px;
@@ -283,6 +283,6 @@
   align-items: center;
   justify-content: center;
   height: 100%;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
 }
 

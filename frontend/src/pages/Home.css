@@ -19,12 +19,12 @@
 
 .loading {
   font-size: 16px;
-  color: #8e8e8e;
+  color: var(--color-text-secondary);
 }
 
 .refreshing-indicator {
   text-align: center;
-  color: #0095f6;
+  color: var(--color-accent);
   font-size: 14px;
   padding: 10px;
 }
